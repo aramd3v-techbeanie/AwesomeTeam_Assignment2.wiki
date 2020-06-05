@@ -6,12 +6,14 @@ Aram Hernandez:
 * Web Service Development & integration
 * Scum Leader
 * Back-end Developer
-Louis Racoma
+
+Tran Phu Quy
 * Testing
 * Back-end Development
 * UML Documentation
 * Database Creation and population
-Rita Akansiima:
+
+Chengze Wu
 * UX/UI Design
 * HTML/CSS Front End
 * JSP
