@@ -1,4 +1,7 @@
 Aram Hernandez:
+1. The most challenging part for me is to based the project on Spring MVC due to the fact that I'm still adapting to the way it actually works
+2. The most valuable part is how Spring is now being used by many companies and we get to learn it on school
+3. I would give a little more emphasis on learning Spring during the course
 
 
 Tran Phu Quy:
