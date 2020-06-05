@@ -1,0 +1,1 @@
+Our hospital management web-based system provides many functions for patients to book, to update an appointment, for doctors to check their schedules and patients' information, for the hospital to manage doctors, patients, appointments, and other utilities.
