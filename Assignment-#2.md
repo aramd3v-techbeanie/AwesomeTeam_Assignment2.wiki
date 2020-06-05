@@ -10,3 +10,6 @@ Tran Phu Quy:
 3. I will follow the step of pull and push to GitHub.
 
 Chengze Wu:
+1. The most challenging part is familiar to use GitHub definitely. Especially, the first time to meet unexpected problem and I don't even know how to start to solve it. The first things is solve the conflict. And it is also new to me to learn how to use spring MVC. It seems like always have issues to run it.
+2. The most valuable part is to learn how to use GitHub which will help me to be more fast to get used to future jobs.
+3. I will do github often and learn to debug spring MVC.
